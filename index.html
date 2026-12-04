@@ -1,0 +1,784 @@
+<!-- @format -->
+
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>37-maktab — Bilim kelajak poydevori</title>
+    <meta
+      name="description"
+      content="37-umumiy o'rta ta'lim maktabining rasmiy veb-sayti: maktab haqida, o'qituvchilar, yangiliklar, dars jadvali va onlayn testlar."
+    />
+    <meta name="theme-color" content="#0e0e0e" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23d87d4a'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='900' font-size='30' text-anchor='middle' fill='white'%3E37%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body>
+    <div class="progress" id="progress"></div>
+    <a class="skip" href="#main">Asosiy mazmunga o'tish</a>
+
+    <!-- ============ HEADER ============ -->
+    <header class="site-header" id="header">
+      <div class="container header-in">
+        <a href="#top" class="logo" aria-label="37-maktab bosh sahifa">
+          <span class="logo-mark">37</span>
+          <span class="logo-text">maktab</span>
+        </a>
+        <nav class="nav" id="nav" aria-label="Asosiy menyu">
+          <a href="#top" class="active">Bosh sahifa</a>
+          <a href="#about">Maktab haqida</a>
+          <a href="#teachers">O'qituvchilar</a>
+          <a href="#news">Yangiliklar</a>
+          <a href="#schedule">Jadval</a>
+          <a href="#tests">Testlar</a>
+          <a href="#gallery">Galereya</a>
+          <a href="#contact">Aloqa</a>
+        </nav>
+        <div class="header-actions">
+          <button
+            class="icon-btn"
+            id="themeBtn"
+            aria-label="Mavzuni almashtirish"
+            title="Kunduzgi / tungi rejim"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+            </svg>
+          </button>
+          <button
+            class="icon-btn burger"
+            id="burger"
+            aria-label="Menyuni ochish"
+            aria-expanded="false"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ============ HERO ============ -->
+      <section class="hero" id="top">
+        <div class="hero-bg" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="overline">Umumiy o'rta ta'lim maktabi</p>
+            <h1>37-maktab:<br />bilim — kelajak <em>poydevori</em></h1>
+            <p class="lead">
+              Bizda har bir o'quvchi o'z qobiliyatini kashf etadi. Zamonaviy
+              sinfxonalar, tajribali ustozlar va do'stona muhit — bularning
+              barchasi bir joyda.
+            </p>
+            <div class="hero-btns">
+              <a href="#tests" class="btn btn-primary">Testlarni boshlash</a>
+              <a href="#about" class="btn btn-ghost">Maktab haqida</a>
+            </div>
+            <div class="hero-tags">
+              <span>🏆 Fan olimpiadalari</span><span>💻 Kompyuter xonalari</span
+              ><span>⚽ Sport to'garaklari</span>
+            </div>
+          </div>
+          <div class="hero-card reveal" style="--d: 0.15s">
+            <div class="hero-art">
+              <svg
+                viewBox="0 0 400 360"
+                role="img"
+                aria-label="Kitoblar va o'quv qo'llanmalari rasmi"
+              >
+                <defs>
+                  <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+                    <stop offset="0" stop-color="#fbaf85" />
+                    <stop offset="1" stop-color="#d87d4a" />
+                  </linearGradient>
+                  <linearGradient id="g2" x1="0" x2="1">
+                    <stop offset="0" stop-color="#2b2b2b" />
+                    <stop offset="1" stop-color="#0e0e0e" />
+                  </linearGradient>
+                </defs>
+                <ellipse cx="200" cy="322" rx="150" ry="16" fill="#00000022" />
+                <g class="float">
+                  <rect
+                    x="70"
+                    y="210"
+                    width="260"
+                    height="46"
+                    rx="8"
+                    fill="url(#g2)"
+                  />
+                  <rect
+                    x="84"
+                    y="222"
+                    width="150"
+                    height="6"
+                    rx="3"
+                    fill="#ffffff55"
+                  />
+                  <rect
+                    x="60"
+                    y="164"
+                    width="250"
+                    height="46"
+                    rx="8"
+                    fill="url(#g1)"
+                  />
+                  <rect
+                    x="76"
+                    y="176"
+                    width="120"
+                    height="6"
+                    rx="3"
+                    fill="#ffffffaa"
+                  />
+                  <rect
+                    x="90"
+                    y="118"
+                    width="240"
+                    height="46"
+                    rx="8"
+                    fill="#fff"
+                    stroke="#d87d4a"
+                    stroke-width="3"
+                  />
+                  <rect
+                    x="106"
+                    y="130"
+                    width="110"
+                    height="6"
+                    rx="3"
+                    fill="#d87d4a"
+                  />
+                </g>
+                <g class="cap">
+                  <polygon
+                    points="200,28 300,70 200,112 100,70"
+                    fill="#0e0e0e"
+                  />
+                  <path
+                    d="M146 92v34c0 14 24 26 54 26s54-12 54-26V92l-54 22z"
+                    fill="#2b2b2b"
+                  />
+                  <line
+                    x1="300"
+                    y1="70"
+                    x2="300"
+                    y2="118"
+                    stroke="#d87d4a"
+                    stroke-width="5"
+                    stroke-linecap="round"
+                  />
+                  <circle cx="300" cy="124" r="8" fill="#d87d4a" />
+                </g>
+              </svg>
+            </div>
+            <div class="hero-badge">
+              <strong id="yearsBadge">25+</strong><span>yillik tajriba</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ STATS ============ -->
+      <section class="stats">
+        <div class="container stats-grid">
+          <div class="stat reveal">
+            <b data-count="1250" data-suffix="+">0</b><span>o'quvchilar</span>
+          </div>
+          <div class="stat reveal" style="--d: 0.08s">
+            <b data-count="85" data-suffix="">0</b><span>o'qituvchilar</span>
+          </div>
+          <div class="stat reveal" style="--d: 0.16s">
+            <b data-count="46" data-suffix="">0</b><span>sinf xonalari</span>
+          </div>
+          <div class="stat reveal" style="--d: 0.24s">
+            <b data-count="320" data-suffix="+">0</b
+            ><span>olimpiada g'oliblari</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ABOUT ============ -->
+      <section class="section" id="about">
+        <div class="container">
+          <header class="sec-head reveal">
+            <p class="overline">Maktab haqida</p>
+            <h2>
+              Biz <em>eng yaxshisini</em><br />o'quvchilarimiz uchun tanlaymiz
+            </h2>
+            <p class="sub">
+              37-maktab — bu shunchaki bino emas. Bu bolalar o'sadigan,
+              o'rganadigan va orzu qiladigan oila.
+            </p>
+          </header>
+
+          <article class="feature reveal">
+            <div class="feature-img">
+              <div class="art art1"><span>📚</span></div>
+            </div>
+            <div class="feature-txt">
+              <p class="overline">Sifatli ta'lim</p>
+              <h3>Chuqur bilim<br />va mustahkam asos</h3>
+              <p>
+                Davlat ta'lim standartlariga to'liq mos dastur, aniq fanlar va
+                xorijiy tillarni chuqurlashtirib o'qitish, har bir o'quvchiga
+                individual yondashuv.
+              </p>
+              <ul class="ticks">
+                <li>Kichik sinf tarkiblari</li>
+                <li>Qo'shimcha tayyorlov darslari</li>
+                <li>Oliy ta'limga kirish uchun maslahatlar</li>
+              </ul>
+              <a class="btn btn-primary" href="#teachers">Ustozlarimiz</a>
+            </div>
+          </article>
+
+          <article class="feature reverse reveal">
+            <div class="feature-img">
+              <div class="art art2"><span>💻</span></div>
+            </div>
+            <div class="feature-txt">
+              <p class="overline">Zamonaviy texnologiyalar</p>
+              <h3>Raqamli<br />ta'lim muhiti</h3>
+              <p>
+                Interfaol doskalar, informatika va robototexnika xonalari,
+                tezkor internet va elektron jurnal. Ota-onalar farzandining
+                baholarini istalgan vaqtda kuzatib boradi.
+              </p>
+              <ul class="ticks">
+                <li>Interfaol doskalar</li>
+                <li>Robototexnika to'garagi</li>
+                <li>Onlayn testlar platformasi</li>
+              </ul>
+              <a class="btn btn-primary" href="#tests">Testlarni sinash</a>
+            </div>
+          </article>
+
+          <article class="feature reveal">
+            <div class="feature-img">
+              <div class="art art3"><span>🏅</span></div>
+            </div>
+            <div class="feature-txt">
+              <p class="overline">Sport va ijod</p>
+              <h3>Sog'lom tan,<br />ijodkor ruh</h3>
+              <p>
+                Futbol, voleybol, shaxmat, raqs, rasm va teatr to'garaklari.
+                Maktabimiz o'quvchilari tuman va viloyat musobaqalarida muntazam
+                sovrinli o'rinlarni egallaydi.
+              </p>
+              <ul class="ticks">
+                <li>12 dan ortiq to'garak</li>
+                <li>Sport zali va maydon</li>
+                <li>Yillik ijod festivali</li>
+              </ul>
+              <a class="btn btn-primary" href="#gallery">Galereya</a>
+            </div>
+          </article>
+
+          <div class="values">
+            <div class="value reveal">
+              <span>🎯</span>
+              <h4>Maqsadimiz</h4>
+              <p>
+                Har bir bolani mustaqil fikrlovchi, vatanparvar va bilimli shaxs
+                sifatida voyaga yetkazish.
+              </p>
+            </div>
+            <div class="value reveal" style="--d: 0.1s">
+              <span>🤝</span>
+              <h4>Qadriyatlarimiz</h4>
+              <p>
+                Hurmat, halollik, mehnatsevarlik va hamkorlik — maktab
+                hayotimizning asosi.
+              </p>
+            </div>
+            <div class="value reveal" style="--d: 0.2s">
+              <span>🚀</span>
+              <h4>Kelajagimiz</h4>
+              <p>
+                Innovatsion yondashuv va xalqaro hamkorlik orqali ta'lim
+                sifatini doimiy oshirib boramiz.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SUBJECTS ============ -->
+      <section class="section dark" id="subjects">
+        <div class="container">
+          <header class="sec-head center reveal">
+            <p class="overline">Fanlar</p>
+            <h2>Biz o'qitadigan <em>asosiy fanlar</em></h2>
+            <p class="sub">
+              Fan kartasini bosing — shu fan bo'yicha test darhol ochiladi.
+            </p>
+          </header>
+          <div class="subject-grid" id="subjectGrid"></div>
+        </div>
+      </section>
+
+      <!-- ============ TEACHERS ============ -->
+      <section class="section" id="teachers">
+        <div class="container">
+          <header class="sec-head reveal">
+            <p class="overline">Jamoamiz</p>
+            <h2>Tajribali <em>o'qituvchilar</em></h2>
+            <p class="sub">
+              Ro'yxatdagi ismlar namuna sifatida berilgan — o'zingizning
+              ustozlaringiz bilan almashtiring.
+            </p>
+          </header>
+          <div class="toolbar reveal">
+            <input
+              type="search"
+              id="teacherSearch"
+              placeholder="Ism yoki fan bo'yicha qidirish…"
+              aria-label="O'qituvchilarni qidirish"
+            />
+            <div class="chips" id="teacherChips" role="tablist"></div>
+          </div>
+          <div class="teacher-grid" id="teacherGrid"></div>
+          <p class="empty" id="teacherEmpty" hidden>Hech narsa topilmadi 🔍</p>
+        </div>
+      </section>
+
+      <!-- ============ ACHIEVEMENTS ============ -->
+      <section class="section soft" id="achievements">
+        <div class="container">
+          <header class="sec-head center reveal">
+            <p class="overline">Yutuqlar</p>
+            <h2>Maktabimiz <em>tarixi</em> va yutuqlari</h2>
+          </header>
+          <ol class="timeline">
+            <li class="reveal">
+              <time>2000</time>
+              <h4>Maktab ochildi</h4>
+              <p>
+                Birinchi o'quv yilida 400 nafar o'quvchi bilan faoliyat
+                boshladik.
+              </p>
+            </li>
+            <li class="reveal">
+              <time>2008</time>
+              <h4>Yangi bino</h4>
+              <p>
+                Zamonaviy o'quv binosi, sport zali va kutubxona foydalanishga
+                topshirildi.
+              </p>
+            </li>
+            <li class="reveal">
+              <time>2015</time>
+              <h4>Informatika markazi</h4>
+              <p>
+                30 o'rinli kompyuter xonasi va tezkor internet yo'lga qo'yildi.
+              </p>
+            </li>
+            <li class="reveal">
+              <time>2020</time>
+              <h4>Raqamli maktab</h4>
+              <p>Elektron jurnal va masofaviy ta'lim platformasiga o'tildi.</p>
+            </li>
+            <li class="reveal">
+              <time>2024</time>
+              <h4>Respublika olimpiadasi</h4>
+              <p>
+                O'quvchilarimiz fan olimpiadalarida yuqori o'rinlarni qo'lga
+                kiritdi.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ============ NEWS ============ -->
+      <section class="section" id="news">
+        <div class="container">
+          <header class="sec-head reveal">
+            <p class="overline">Yangiliklar</p>
+            <h2>Maktabdagi <em>so'nggi voqealar</em></h2>
+          </header>
+          <div class="chips reveal" id="newsChips"></div>
+          <div class="news-grid" id="newsGrid"></div>
+        </div>
+      </section>
+
+      <!-- ============ SCHEDULE ============ -->
+      <section class="section dark" id="schedule">
+        <div class="container">
+          <header class="sec-head reveal">
+            <p class="overline">Dars jadvali</p>
+            <h2>Sinfingizni <em>tanlang</em></h2>
+            <p class="sub">
+              Jadval namuna tarzida avtomatik yaratiladi. Haqiqiy jadvalni
+              <code>app.js</code> ichida o'zgartirishingiz mumkin.
+            </p>
+          </header>
+          <div class="sched-controls reveal">
+            <label
+              >Sinf
+              <select id="classSelect" aria-label="Sinfni tanlang"></select>
+            </label>
+            <div class="chips" id="dayChips"></div>
+          </div>
+          <div class="sched-list" id="schedList"></div>
+        </div>
+      </section>
+
+      <!-- ============ TESTS ============ -->
+      <section class="section" id="tests">
+        <div class="container">
+          <header class="sec-head center reveal">
+            <p class="overline">Onlayn testlar</p>
+            <h2>Bilimingizni <em>sinab ko'ring</em></h2>
+            <p class="sub">
+              8 ta fan · 80 ta savol · vaqt hisoblagich · tushuntirishlar ·
+              sertifikat
+            </p>
+          </header>
+
+          <div class="quiz-card reveal" id="quiz">
+            <!-- Boshlash oynasi -->
+            <div class="q-screen" id="qStart">
+              <div class="q-opts">
+                <label
+                  >Ismingiz
+                  <input
+                    type="text"
+                    id="playerName"
+                    placeholder="Masalan: Ali Valiyev"
+                    maxlength="40"
+                    autocomplete="name"
+                  />
+                </label>
+                <label
+                  >Savollar soni
+                  <select id="qCount">
+                    <option value="5">5 ta (tezkor)</option>
+                    <option value="10" selected>10 ta (to'liq)</option>
+                  </select>
+                </label>
+                <label
+                  >Har savolga vaqt
+                  <select id="qTime">
+                    <option value="0">Cheklanmagan</option>
+                    <option value="20">20 soniya</option>
+                    <option value="30" selected>30 soniya</option>
+                    <option value="45">45 soniya</option>
+                  </select>
+                </label>
+              </div>
+              <h3 class="q-h">Fanni tanlang</h3>
+              <div class="pick-grid" id="pickGrid"></div>
+              <div class="best-box" id="bestBox"></div>
+            </div>
+
+            <!-- Savol oynasi -->
+            <div class="q-screen" id="qPlay" hidden>
+              <div class="q-top">
+                <div class="q-meta">
+                  <span id="qSubj">Fan</span><span id="qNum">1/10</span>
+                </div>
+                <div class="q-timer" id="qTimerWrap">
+                  <svg viewBox="0 0 36 36">
+                    <circle class="bg" cx="18" cy="18" r="15.5" />
+                    <circle
+                      class="fg"
+                      id="qRing"
+                      cx="18"
+                      cy="18"
+                      r="15.5"
+                    /></svg
+                  ><b id="qTimer">30</b>
+                </div>
+              </div>
+              <div class="bar"><i id="qBar"></i></div>
+              <h3 class="q-text" id="qText">Savol</h3>
+              <div class="answers" id="qAnswers"></div>
+              <div class="q-explain" id="qExplain" hidden></div>
+              <div class="q-foot">
+                <span class="q-score">Ball: <b id="qScore">0</b></span>
+                <span class="q-hint">Klaviatura: 1–4</span>
+                <button class="btn btn-primary" id="qNext" disabled>
+                  Keyingi savol →
+                </button>
+              </div>
+            </div>
+
+            <!-- Natija oynasi -->
+            <div class="q-screen" id="qEnd" hidden>
+              <div class="result">
+                <div class="ring" id="resRing"><b id="resPct">0%</b></div>
+                <div class="res-txt">
+                  <p class="overline" id="resGrade">Natija</p>
+                  <h3 id="resTitle">Tabriklaymiz!</h3>
+                  <p id="resMsg"></p>
+                  <div class="res-stats">
+                    <span>✅ <b id="resRight">0</b> to'g'ri</span>
+                    <span>❌ <b id="resWrong">0</b> xato</span>
+                    <span>⏱ <b id="resTime">0</b> soniya</span>
+                  </div>
+                  <div class="res-btns">
+                    <button class="btn btn-primary" id="resAgain">
+                      Qayta urinish
+                    </button>
+                    <button class="btn btn-ghost" id="resMenu">
+                      Boshqa fan
+                    </button>
+                    <button class="btn btn-ghost" id="resCert">
+                      🎓 Sertifikat
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <h4 class="rev-h">Javoblar tahlili</h4>
+              <div class="review" id="resReview"></div>
+            </div>
+          </div>
+
+          <div class="history reveal" id="history" hidden>
+            <div class="history-head">
+              <h3>So'nggi natijalaringiz</h3>
+              <button class="link-btn" id="clearHistory">Tozalash</button>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Sana</th>
+                    <th>Ism</th>
+                    <th>Fan</th>
+                    <th>Natija</th>
+                    <th>Baho</th>
+                  </tr>
+                </thead>
+                <tbody id="historyBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ GALLERY ============ -->
+      <section class="section soft" id="gallery">
+        <div class="container">
+          <header class="sec-head reveal">
+            <p class="overline">Galereya</p>
+            <h2>Maktab hayotidan <em>lavhalar</em></h2>
+            <p class="sub">
+              Bu yerdagi kartalar namuna — <code>app.js</code> ichidagi
+              <code>GALLERY</code> ro'yxatini o'zgartiring.
+            </p>
+          </header>
+          <div class="gallery-grid" id="galleryGrid"></div>
+        </div>
+      </section>
+
+      <!-- ============ FAQ ============ -->
+      <section class="section">
+        <div class="container narrow">
+          <header class="sec-head center reveal">
+            <p class="overline">Savol-javob</p>
+            <h2>Ko'p so'raladigan <em>savollar</em></h2>
+          </header>
+          <div class="faq reveal" id="faq">
+            <details open>
+              <summary>Birinchi sinfga qanday qabul qilinadi?</summary>
+              <p>
+                Qabul onlayn tizim orqali amalga oshiriladi. Zarur hujjatlar:
+                tug'ilganlik haqida guvohnoma, yashash joyidan ma'lumotnoma va
+                tibbiy ma'lumotnoma (086-shakl).
+              </p>
+            </details>
+            <details>
+              <summary>Dars qaysi vaqtda boshlanadi?</summary>
+              <p>
+                1-smena soat 08:00 da, 2-smena soat 13:30 da boshlanadi. Aniq
+                jadval sinfingiz bo'yicha yuqoridagi «Jadval» bo'limida.
+              </p>
+            </details>
+            <details>
+              <summary>To'garaklarga qanday yozilsa bo'ladi?</summary>
+              <p>
+                To'garaklarga yozilish bepul. Sinf rahbari yoki ma'naviyat
+                bo'yicha direktor o'rinbosariga murojaat qiling.
+              </p>
+            </details>
+            <details>
+              <summary>
+                Ota-ona farzandining baholarini qayerdan ko'radi?
+              </summary>
+              <p>
+                Maktabning elektron jurnali orqali. Kirish uchun login-parolni
+                sinf rahbaridan oling.
+              </p>
+            </details>
+            <details>
+              <summary>Onlayn testlar uchun ro'yxatdan o'tish kerakmi?</summary>
+              <p>
+                Yo'q. Faqat ismingizni kiriting va fanni tanlang. Natijalar
+                qurilmangizda saqlanadi.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section class="section dark" id="contact">
+        <div class="container contact-grid">
+          <div class="reveal">
+            <p class="overline">Aloqa</p>
+            <h2>Biz bilan <em>bog'laning</em></h2>
+            <p class="sub">
+              Savol, taklif yoki shikoyatingiz bo'lsa — yozing. Javob berishga
+              harakat qilamiz.
+            </p>
+            <ul class="contact-list">
+              <li>
+                <span>📍</span>
+                <div>
+                  <b>Manzil</b>
+                  <p data-school="address"></p>
+                </div>
+              </li>
+              <li>
+                <span>📞</span>
+                <div>
+                  <b>Telefon</b>
+                  <p>
+                    <a data-school="phoneLink" data-school-attr="href"
+                      ><span data-school="phone"></span
+                    ></a>
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span>✉️</span>
+                <div>
+                  <b>Email</b>
+                  <p>
+                    <a data-school="emailLink" data-school-attr="href"
+                      ><span data-school="email"></span
+                    ></a>
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span>🕐</span>
+                <div>
+                  <b>Ish vaqti</b>
+                  <p data-school="hours"></p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <form
+            class="form reveal"
+            id="contactForm"
+            novalidate
+            style="--d: 0.12s"
+          >
+            <h3>Xabar yuborish</h3>
+            <label
+              >Ismingiz<input
+                name="name"
+                type="text"
+                required
+                minlength="2"
+                placeholder="Ismingiz" /><small class="err"></small
+            ></label>
+            <label
+              >Telefon yoki email<input
+                name="contact"
+                type="text"
+                required
+                placeholder="+998 90 000 00 00" /><small class="err"></small
+            ></label>
+            <label
+              >Mavzu
+              <select name="topic">
+                <option>Qabul haqida</option>
+                <option>O'quv jarayoni</option>
+                <option>Taklif</option>
+                <option>Boshqa</option>
+              </select>
+            </label>
+            <label
+              >Xabar<textarea
+                name="msg"
+                rows="4"
+                required
+                minlength="10"
+                placeholder="Xabaringizni yozing…"
+              ></textarea
+              ><small class="err"></small
+            ></label>
+            <button class="btn btn-primary" type="submit">Yuborish</button>
+            <p class="form-ok" id="formOk" hidden>
+              ✅ Rahmat! Xabaringiz qabul qilindi.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <div class="container foot-grid">
+        <div>
+          <a href="#top" class="logo"
+            ><span class="logo-mark">37</span
+            ><span class="logo-text">maktab</span></a
+          >
+          <p class="foot-p">
+            37-umumiy o'rta ta'lim maktabi — bilim, tarbiya va kelajak sari
+            yo'l. Biz har bir o'quvchining muvaffaqiyatidan faxrlanamiz.
+          </p>
+        </div>
+        <nav class="foot-nav" aria-label="Pastki menyu">
+          <a href="#about">Maktab haqida</a><a href="#teachers">O'qituvchilar</a
+          ><a href="#news">Yangiliklar</a><a href="#tests">Testlar</a
+          ><a href="#contact">Aloqa</a>
+        </nav>
+      </div>
+      <div class="container foot-bottom">
+        <span
+          >© <span id="year"></span> 37-maktab. Barcha huquqlar
+          himoyalangan.</span
+        >
+        <span>Ilm — eng katta boylik 📖</span>
+      </div>
+    </footer>
+
+    <!-- Modal / Lightbox -->
+    <div class="modal" id="modal" hidden>
+      <div
+        class="modal-box"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle"
+      >
+        <button class="modal-x" id="modalX" aria-label="Yopish">×</button>
+        <div id="modalBody"></div>
+      </div>
+    </div>
+
+    <button class="to-top" id="toTop" aria-label="Yuqoriga qaytish">↑</button>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
